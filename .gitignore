@@ -2,3 +2,6 @@ __pycache__/
 .env
 *.tfstate*
 .terraform/
+infra/build.zip
+infra/event.json
+infra/out.json
