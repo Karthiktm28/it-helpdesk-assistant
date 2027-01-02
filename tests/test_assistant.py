@@ -5,7 +5,8 @@ class Quality(unittest.TestCase):
     def test_right_document(self):
         cases = {"My till is offline": "till-offline.md",
                  "I forgot my password": "password-reset.md",
-                 "The receipt printer is not printing": "printer.md"}
+                 "The receipt printer is not printing": "printer.md"
+                 "Generate end till report before final pickup": "end-till-report.md"}
         for question, source in cases.items():
             self.assertEqual(answer(question)["source"], source, question)
 
